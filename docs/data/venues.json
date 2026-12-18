@@ -129,6 +129,11 @@
    "name": "kopf",
    "url": "https://www.planomato.com",
    "enabled": true
+  },
+  {
+   "name": "Nationaltheater Mannheim",
+   "url": "https://www.nationaltheater-mannheim.de",
+   "enabled": true
   }
  ],
  "Heidelberg": [

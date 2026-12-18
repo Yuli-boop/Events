@@ -1,1 +1,656 @@
-{"city":"Mannheim","updated":null,"status":{},"events":[]}
+{
+ "city": "Mannheim",
+ "updated": "2026-12-18T15:52:26+00:00",
+ "status": {
+  "MS Connexion Complex Mannheim": "11 events",
+  "7er Club Mannheim": "nothing found this time",
+  "SOHO – The Club": "failed: no readable programme found",
+  "Stamitz-Orchester Mannheim": "2 events",
+  "Schloss Mannheim": "2 events",
+  "Rosengarten Mannheim": "51 events",
+  "Popakademie Baden‑Württemberg Mannheim": "failed: no readable programme found",
+  "Alte Feuerwache Mannheim": "3 events",
+  "Kulturbrücken Jungbusch": "4 events"
+ },
+ "events": [
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "FREE RAVE • Vol. 15",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "20:00",
+   "title": "Thomas Siffling ft. Menna Mulugeta - Christmas Time Is Here",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "SUPER SCHWARZER NACHMITTAG • inkl. DÜSCHDA Markt",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "18:00",
+   "title": "Weihnachtsfeier",
+   "venue": "Kulturbrücken Jungbusch",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.kulturbruecken-mannheim.de"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "20:00",
+   "title": "Blechschaden - Weihnachtskonzert",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "19:30",
+   "title": "Drei Haselnüsse Für Aschenbrödel",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:30",
+   "title": "Zauberflöte - Für Die Ganze Familie - Mit Erzähler",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:30",
+   "title": "Schwanensee - Ballettmärchen Mit Erzähler",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:30",
+   "title": "Der Nussknacker - Klassisches Ballett Mit Orchester",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "19:00",
+   "title": "Tatsächlich… Liebe In Concert - Der Weihnachtsklassiker Mit Live-Orchester",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "",
+   "title": "ALL NIGHT LONG • X-Mas Special",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "",
+   "title": "MEGA XMAS GAYWERK",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "",
+   "title": "K-POP PARTY • K-POP KILLS CHRISTMAS!",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "19:00",
+   "title": "Der Herr Der Ringe & Der Hobbit - Cinema Festival Symphonics",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "19:30",
+   "title": "Bach In Space - Klavier: Danae Dörken",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:00",
+   "title": "The Music Of Star Wars – Live In Concert - Cinema Festival Symphonics",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "Erika Stucky",
+   "venue": "Alte Feuerwache Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/termin/2026/dezember/30/erika-stucky-11/"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "SLVSTR • HARD INS NEUE JAHR",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "19:30",
+   "title": "The Harlem Gospel Singers",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "",
+   "title": "SUPER SCHWARZES MANNHEIM",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "20:00",
+   "title": "Neujahrskonzert 2027 - Festliche Johann Strauß-Gala",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "20:00",
+   "title": "Schwanensee - Royal Classical Ballet",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "20:00",
+   "title": "Das Phantom Der Oper - Die Originalproduktion Von Sasson/Sautter",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "20:00",
+   "title": "Opern Auf Bayrisch Von Paul Schallweg",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "20:00",
+   "title": "Best Of Musicals - Highlights Aus über 20 Musicals",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "20:00",
+   "title": "The Magic Of Hans Zimmer - The Concert - Cinema Festival Symphonics",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "18:00",
+   "title": "3. Abo-Konzert Mannheim",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "20:00",
+   "title": "Hayato Sumino",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "19:30",
+   "title": "Schwanensee - International Festival Ballet & Orchestra",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "20:00",
+   "title": "Urban Priol - TILT! Der Jahresrückblick 2026",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "19:00",
+   "title": "Reinhold Messner Live - Über Leben",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "",
+   "title": "Plexus polaire (NO/FR): Trust me for a while",
+   "venue": "Alte Feuerwache Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/termin/2027/januar/21/plexus-polaire-no-fr-trust-me-for-a-while/"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "18:30",
+   "title": "Traumkonzert",
+   "venue": "Schloss Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.concerti.de/termine/traumkonzert-schloss-mannheim-984571/#date-1021524"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "20:00",
+   "title": "Anna Netrebko: Brian Jagde Und George Petean & Philharmonie Baden-Baden",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "20:00",
+   "title": "CELLOSTORM (Cello, Rock & Pop /Brasilien)",
+   "venue": "Kulturbrücken Jungbusch",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.kulturbruecken-mannheim.de"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "17:00",
+   "title": "Neujahrskonzert der Stadt Bruchsal",
+   "venue": "Stamitz-Orchester Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.stamitzorchester-mannheim.de/konzerte/"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "19:00",
+   "title": "Mujeres - Tango con Camila Arriva (ARG)",
+   "venue": "Kulturbrücken Jungbusch",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.kulturbruecken-mannheim.de"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "",
+   "title": "Raum 305 (DE): Hier sowie dort",
+   "venue": "Alte Feuerwache Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/termin/2027/januar/27/raum-305-de-hier-sowie-dort/"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "",
+   "title": "DEXIT TECHNO • Industrial Cathedral",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2027-02-01",
+   "time": "20:00",
+   "title": "Mabel Matiz - Live In Mannheim",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-04",
+   "time": "20:00",
+   "title": "Royal Philharmonic Orchestra - J. Lisiecki - V. Petrenko",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-05",
+   "time": "14:30",
+   "title": "Loriot - Die Ente Bleibt Draußen!",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-05",
+   "time": "15:30",
+   "title": "Dinotastic Live! Die Reise Zum Feuervulkan",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-05",
+   "time": "20:00",
+   "title": "SIXX PAXX - Dreams Tour 2026/27",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-05",
+   "time": "20:30",
+   "title": "The Music Of Queen Live - Mit Valentin Findling - Europa-Tour 2027",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-06",
+   "time": "",
+   "title": "SUPER SCHWARZES MANNHEIM",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2027-02-09",
+   "time": "19:00",
+   "title": "Die Schöne Und Das Biest - Das Neue Musical",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-09",
+   "time": "20:00",
+   "title": "Die Musik Von Coldplay",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-09",
+   "time": "20:00",
+   "title": "Heavy Symphony - Ikonische Rock- & Metal-Hits Im Orchesterklang",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-10",
+   "time": "20:00",
+   "title": "Atze Schröder - Lovemachine",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-10",
+   "time": "20:00",
+   "title": "BEAT IT! - Die Erfolgsshow über Den King Of Pop!",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-11",
+   "time": "20:00",
+   "title": "FALCO MEETS AMADEUS",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-11",
+   "time": "20:00",
+   "title": "HEINER LAUTERBACH - Like A Hobo",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-12",
+   "time": "",
+   "title": "DEXIT TECHNO • Toxic Turbine",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2027-02-12",
+   "time": "20:00",
+   "title": "One Night Of Dire Straits - Tribute Show",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-13",
+   "time": "20:00",
+   "title": "PAUL PANZER - Schöne Neue Welt - Welcome To Hell",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-14",
+   "time": "18:00",
+   "title": "Top Gun: Maverick - In Concert",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-20",
+   "time": "19:00",
+   "title": "Konzert im Rosengarten Mannheim",
+   "venue": "Stamitz-Orchester Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.stamitzorchester-mannheim.de/konzerte/kartenvorverkauf/"
+  },
+  {
+   "date": "2027-02-21",
+   "time": "18:00",
+   "title": "4. Abo-Konzert Mannheim",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-21",
+   "time": "20:00",
+   "title": "Helge Schneider",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-26",
+   "time": "19:00",
+   "title": "Power Tango Trio (Argentinien)",
+   "venue": "Kulturbrücken Jungbusch",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.kulturbruecken-mannheim.de"
+  },
+  {
+   "date": "2027-02-27",
+   "time": "19:30",
+   "title": "Kastelruther Spatzen - DolomitenSchatz - Live On Tour 2027",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-02-27",
+   "time": "19:30",
+   "title": "Rock The Ballet",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-03-02",
+   "time": "20:00",
+   "title": "The Simon & Garfunkel Story",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-03-05",
+   "time": "19:30",
+   "title": "Aynur Dogan",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-03-06",
+   "time": "",
+   "title": "SUPER SCHWARZES MANNHEIM",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html"
+  },
+  {
+   "date": "2027-03-07",
+   "time": "15:00",
+   "title": "Schneekönigin - Das Musical",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-03-07",
+   "time": "17:00",
+   "title": "FIRE OF GEORGIA - Royal National Ballet",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-03-08",
+   "time": "20:00",
+   "title": "Loreena McKennitt",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-03-14",
+   "time": "15:00",
+   "title": "Familienkonzert Der Mannheimer Bläserphilharmonie 2027 - Der Feuervogel",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  },
+  {
+   "date": "2027-03-14",
+   "time": "19:00",
+   "title": "POP DIVAS - Der Soundtrack Deines Lebens - Das Tribute-Konzert Der Superstars",
+   "venue": "Rosengarten Mannheim",
+   "category": "concert",
+   "price": "",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim/"
+  }
+ ]
+}

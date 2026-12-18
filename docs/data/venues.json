@@ -1,1 +1,49 @@
-{}
+{
+ "Mannheim": [
+  {
+   "name": "MS Connexion Complex Mannheim",
+   "url": "https://www.msconnexion.com/programm/club-party.html",
+   "enabled": true
+  },
+  {
+   "name": "7er Club Mannheim",
+   "url": "https://www.adticket.de/7er-Club-Mannheim.html",
+   "enabled": true
+  },
+  {
+   "name": "SOHO – The Club",
+   "url": "https://www.regioactive.de/clubs-locations/20600/mannheim",
+   "enabled": true
+  },
+  {
+   "name": "Stamitz-Orchester Mannheim",
+   "url": "https://www.stamitzorchester-mannheim.de/konzerte",
+   "enabled": true
+  },
+  {
+   "name": "Schloss Mannheim",
+   "url": "https://www.concerti.de/spielstaetten/schloss-mannheim",
+   "enabled": true
+  },
+  {
+   "name": "Rosengarten Mannheim",
+   "url": "https://www.musik-dresden.de/mannheim/rosengarten-mannheim",
+   "enabled": true
+  },
+  {
+   "name": "Popakademie Baden‑Württemberg Mannheim",
+   "url": "https://regioactive.de/location/mannheim/popakademie-baden-wuerttemberg-4BldQgh7xf.html",
+   "enabled": true
+  },
+  {
+   "name": "Alte Feuerwache Mannheim",
+   "url": "http://www.altefeuerwache.com.",
+   "enabled": true
+  },
+  {
+   "name": "Kulturbrücken Jungbusch",
+   "url": "http://www.kulturbruecken-mannheim.de",
+   "enabled": true
+  }
+ ]
+}

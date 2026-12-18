@@ -156,6 +156,11 @@
    "name": "Techno Mannheim",
    "url": "https://techno-essentials.de/pages/techno-events-mannheim",
    "enabled": true
+  },
+  {
+   "name": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "url": "https://www.mrn-news.de",
+   "enabled": true
   }
  ]
 }

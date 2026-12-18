@@ -4,7 +4,7 @@
   "Heidelberg"
  ],
  "city": "Mannheim & Heidelberg",
- "updated": "2026-12-18T17:44:30+00:00",
+ "updated": "2026-12-18T18:16:06+00:00",
  "status": {
   "MS Connexion Complex Mannheim": "skipped: AI limit for today reached, will retry next run",
   "7er Club Mannheim": "19 events",
@@ -20,19 +20,21 @@
   "Filmriss": "failed: site disallows automated access",
   "Mono Mannheim": "failed: no programme with dates on this page",
   "Schneckenhof Mannheim": "skipped: AI limit for today reached, will retry next run",
-  "Rosengarten": "12 events",
+  "Rosengarten": "skipped: AI limit for today reached, will retry next run",
   "Popakademie Baden-Württemberg": "skipped: AI limit for today reached, will retry next run",
   "Altes Volksbad": "failed: no programme with dates on this page",
   "Jazz Lounge Mannheim": "skipped: AI limit for today reached, will retry next run",
   "KIOSK": "skipped: AI limit for today reached, will retry next run",
   "Tiffany Mannheim": "skipped: AI limit for today reached, will retry next run",
+  "Musikkneipe Eltmann": "skipped: AI limit for today reached, will retry next run",
   "Jazzkeller": "skipped: AI limit for today reached, will retry next run",
   "Techno Mannheim": "16 events",
   "kopf": "9 events",
-  "HD-Konzert": "1 events",
+  "HD-Konzert": "skipped: AI limit for today reached, will retry next run",
   "THE JAZZ CLUB Heidelberg Tickets": "39 events",
-  "🎸 Konzerte in Heidelberg": "15 events",
-  "Mannheim LGBTQ+ Travel Guide": "7 events"
+  "🎸 Konzerte in Heidelberg": "failed: no readable programme found",
+  "Mannheim LGBTQ+ Travel Guide": "7 events",
+  "Karlstorbahnhof lädt zum Picknick mit Livemusik": "8 events"
  },
  "events": [
   {
@@ -82,12 +84,34 @@
   {
    "date": "2026-12-18",
    "time": "",
+   "title": "Show en el Tablao Flamenco 1911 + 1 Bebida de Bienvenida",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/show-en-el-tablao-flamenco-1911-1-bebida-de-bienvenida-e164935",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
    "title": "Teatro Flamenco: espectáculo Emociones",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
    "url": "https://www.koobit.com/teatro-flamenco-espectaculo-emociones-e150664",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:00",
+   "title": "Landau: Traditioneller Christbaummarkt in der Langstraße startet am 9. Dezember",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "0 €",
+   "url": "https://www.mrn-news.de/mrn-event/landau-traditioneller-christbaummarkt-in-der-langstrasse-startet-am-9-dezember-9/",
    "city": "Heidelberg"
   },
   {
@@ -104,12 +128,12 @@
   {
    "date": "2026-12-18",
    "time": "11:00",
-   "title": "Youngstown State Penguins Men's Basketball vs Penn State-Shenango Lions Men's Basketball",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "title": "Frankenthaler Weihnachtsmarkt 2026: Festlicher Budenzauber auf Rathausplatz und Kornmarkt",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
    "category": "concert",
    "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/youngstown-state-vs-penn-state-shenango-e247683",
+   "price": "0 €",
+   "url": "https://www.mrn-news.de/mrn-event/frankenthaler-weihnachtsmarkt-2026-festlicher-budenzauber-auf-rathausplatz-und-kornmarkt-25/",
    "city": "Heidelberg"
   },
   {
@@ -257,24 +281,13 @@
   },
   {
    "date": "2026-12-18",
-   "time": "17:30",
-   "title": "Barcelona: Concierto Clásico | Vivaldi – Las Cuatro Estaciones, Mozart, Beethoven y más",
+   "time": "17:00",
+   "title": "Mica Paris",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/barcelona-concierto-clasico-vivaldi-las-cuatro-estaciones-mozart-beethoven-y-mas-e146280",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "17:30",
-   "title": "Barcelona: Concierto de Navidad | Vivaldi, Bach y Mozart en la Basílica de la Mercè",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/barcelona-concierto-de-navidad-vivaldi-bach-y-mozart-en-la-basilica-de-la-merce-e264554",
+   "url": "https://www.koobit.com/mica-paris-e166466",
    "city": "Heidelberg"
   },
   {
@@ -290,46 +303,24 @@
   },
   {
    "date": "2026-12-18",
-   "time": "17:45",
-   "title": "Candlelight Navidad: Bandas Sonoras Navideñas",
+   "time": "18:00",
+   "title": "Candlelight: Tribut an Phil Collins",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/candlelight-navidad-bandas-sonoras-navidenas-e183908",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "17:45",
-   "title": "Candlelight: Christmas Movie Soundtracks",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/candlelight-christmas-movie-soundtracks-e177173",
+   "url": "https://www.koobit.com/candlelight-tribut-an-phil-collins-e180904",
    "city": "Heidelberg"
   },
   {
    "date": "2026-12-18",
    "time": "18:00",
-   "title": "Candlelight: Ed Sheeran & Coldplay",
+   "title": "Candlelight: i classici del Natale a Palazzo Ripetta",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/candlelight-ed-sheeran-coldplay-e164933",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "18:00",
-   "title": "Candlelight: Tribut an Hans Zimmer",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/candlelight-tribut-an-hans-zimmer-e146281",
+   "url": "https://www.koobit.com/candlelight-i-classici-del-natale-a-palazzo-ripetta-e172919",
    "city": "Heidelberg"
   },
   {
@@ -367,6 +358,17 @@
   },
   {
    "date": "2026-12-18",
+   "time": "19:30",
+   "title": "Ludwigshafen &#8211; Tanz: &#8222;Vollmond&#8220; im Pfalzbau",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.mrn-news.de/mrn-event/ludwigshafen-tanz-vollmond-im-pfalzbau/2026-12-18/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-18",
    "time": "20:00",
    "title": "Khadim Seck, Tony Clark und Max Clouth - „Triartlon\"",
    "venue": "🎸 Konzerte in Heidelberg",
@@ -378,6 +380,17 @@
   },
   {
    "date": "2026-12-18",
+   "time": "20:00",
+   "title": "Ludwigshafen – Prinzregenten Theater – Rent-a-Friend",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "21 €",
+   "url": "https://www.mrn-news.de/mrn-event/ludwigshafen-prinzregenten-theater-rent-a-friend-2/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-18",
    "time": "21:00",
    "title": "Gitarrenduo Ebert und Berninger",
    "venue": "🎸 Konzerte in Heidelberg",
@@ -385,6 +398,17 @@
    "genre": "",
    "price": "",
    "url": "https://www.eventfinder.de/veranstaltung/3283316/gitarrenduo-ebert-und-berninger-in-heidelberg-am-2026-12-18-um-21-00-uhr/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "22:00",
+   "title": "Ludwigshafen &#8211; Konzert: Express Brass Band im Pfalzbau",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "Soul / Jazz",
+   "price": "",
+   "url": "https://www.mrn-news.de/mrn-event/ludwigshafen-konzert-express-brass-band-im-pfalzbau/2026-12-18/",
    "city": "Heidelberg"
   },
   {
@@ -463,6 +487,39 @@
    "price": "",
    "url": "https://www.planomato.com/es/castellon-de-la-plana/p/partido-exhibicion-despedida-roberto-bautista",
    "city": "Mannheim"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:00",
+   "title": "Landau: Traditioneller Christbaummarkt in der Langstraße startet am 9. Dezember",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "0 €",
+   "url": "https://www.mrn-news.de/mrn-event/landau-traditioneller-christbaummarkt-in-der-langstrasse-startet-am-9-dezember-10/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:00",
+   "title": "Mannheim: „Advent mal anders“ – kostenloser Theaterworkshop zur Weihnachtszeit in der Abendakademie",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "0 €",
+   "url": "https://www.mrn-news.de/mrn-event/mannheim-advent-mal-anders-kostenloser-theaterworkshop-zur-weihnachtszeit-in-der-abendakademie-2/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "15:30",
+   "title": "Frankenthal &#8211; Ballet of Lights 2026: Cinderella verzaubert Frankenthal mit spektakulärer Lichtshow",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "33 €",
+   "url": "https://www.mrn-news.de/mrn-event/frankenthal-ballet-of-lights-2026-cinderella-verzaubert-frankenthal-mit-spektakulaerer-lichtshow/",
+   "city": "Heidelberg"
   },
   {
    "date": "2026-12-19",

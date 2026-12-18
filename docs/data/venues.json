@@ -44,6 +44,118 @@
    "name": "Kulturbrücken Jungbusch",
    "url": "http://www.kulturbruecken-mannheim.de",
    "enabled": true
+  },
+  {
+   "name": "King Kong",
+   "url": "https://www.schwetzinger-zeitung.de",
+   "enabled": true
+  },
+  {
+   "name": "Soho Mannheim",
+   "url": "https://www.soho-club.de",
+   "enabled": true
+  },
+  {
+   "name": "Filmriss",
+   "url": "https://www.mapquest.com",
+   "enabled": true
+  },
+  {
+   "name": "Mono Mannheim",
+   "url": "https://mono-mannheim.de",
+   "enabled": true
+  },
+  {
+   "name": "Schneckenhof Mannheim",
+   "url": "https://mannheim.at",
+   "enabled": true
+  },
+  {
+   "name": "7er Club Mannheim",
+   "url": "https://7er-club.de/events-list",
+   "enabled": true
+  },
+  {
+   "name": "Schloss Mannheim",
+   "url": "https://www.schloss-mannheim.de",
+   "enabled": true
+  },
+  {
+   "name": "Rosengarten",
+   "url": "https://www.rosengarten-mannheim.de",
+   "enabled": true
+  },
+  {
+   "name": "Popakademie Baden-Württemberg",
+   "url": "https://www.popakademie.de",
+   "enabled": true
+  },
+  {
+   "name": "Altes Volksbad",
+   "url": "https://altes-volksbad.next-mannheim.de",
+   "enabled": true
+  },
+  {
+   "name": "Jazz Lounge Mannheim",
+   "url": "https://altefeuerwache.com",
+   "enabled": true
+  },
+  {
+   "name": "KIOSK",
+   "url": "https://www.oeffnungszeitenbuch.de",
+   "enabled": true
+  },
+  {
+   "name": "Tiffany Mannheim",
+   "url": "https://tiffany-mannheim.de",
+   "enabled": true
+  },
+  {
+   "name": "Musikkneipe Eltmann",
+   "url": "https://www.musikkneipe-eltmann.de",
+   "enabled": true
+  },
+  {
+   "name": "Jazzkeller",
+   "url": "http://www.jazzkeller.com",
+   "enabled": true
+  },
+  {
+   "name": "Techno Mannheim",
+   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
+   "enabled": true
+  },
+  {
+   "name": "kopf",
+   "url": "https://www.planomato.com",
+   "enabled": true
+  }
+ ],
+ "Heidelberg": [
+  {
+   "name": "HD-Konzert",
+   "url": "https://www.uni-heidelberg.de",
+   "enabled": true
+  },
+  {
+   "name": "THE JAZZ CLUB Heidelberg Tickets",
+   "url": "https://www.koobit.com",
+   "enabled": true
+  },
+  {
+   "name": "🎸 Konzerte in Heidelberg",
+   "url": "https://www.eventfinder.de/heidelberg/konzerte",
+   "enabled": true
+  },
+  {
+   "name": "Mannheim LGBTQ+ Travel Guide",
+   "url": "https://gayborhood.com",
+   "enabled": true
+  },
+  {
+   "name": "Techno Mannheim",
+   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
+   "enabled": true
   }
  ]
 }

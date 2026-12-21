@@ -4,677 +4,501 @@
   "Heidelberg"
  ],
  "city": "Mannheim & Heidelberg",
- "updated": "2026-12-18T21:35:07+00:00",
+ "updated": "2026-12-21T12:06:12+00:00",
  "status": {
-  "MS Connexion Complex Mannheim": "11 events",
-  "7er Club Mannheim": "19 events",
+  "MS Connexion Complex Mannheim": "10 events",
+  "7er Club Mannheim": "20 events",
   "SOHO – The Club": "failed: site not readable automatically",
   "Stamitz-Orchester Mannheim": "2 events",
-  "Schloss Mannheim": "skipped: AI limit for today reached, will retry next run",
+  "Schloss Mannheim": "1 events",
   "Rosengarten Mannheim": "failed: site not readable automatically",
   "Popakademie Baden‑Württemberg Mannheim": "failed: site not readable automatically",
   "Alte Feuerwache Mannheim": "3 events",
   "Kulturbrücken Jungbusch": "failed: no programme with dates on this page",
-  "King Kong": "skipped: AI limit for today reached, will retry next run",
-  "Soho Mannheim": "5 events",
-  "Filmriss": "failed: site disallows automated access",
+  "King Kong": "nothing found this time",
+  "Soho Mannheim": "4 events",
+  "Filmriss": "failed: no programme with dates on this page",
   "Mono Mannheim": "failed: no programme with dates on this page",
-  "Schneckenhof Mannheim": "skipped: AI limit for today reached, will retry next run",
+  "Schneckenhof Mannheim": "nothing found this time",
   "Rosengarten": "12 events",
-  "Popakademie Baden-Württemberg": "skipped: AI limit for today reached, will retry next run",
+  "Popakademie Baden-Württemberg": "2 events",
   "Altes Volksbad": "failed: no programme with dates on this page",
-  "Jazz Lounge Mannheim": "skipped: AI limit for today reached, will retry next run",
-  "KIOSK": "skipped: AI limit for today reached, will retry next run",
-  "Tiffany Mannheim": "skipped: AI limit for today reached, will retry next run",
-  "Musikkneipe Eltmann": "skipped: AI limit for today reached, will retry next run",
-  "Jazzkeller": "skipped: AI limit for today reached, will retry next run",
-  "Techno Mannheim": "16 events",
-  "kopf": "9 events",
-  "Nationaltheater Mannheim": "skipped: AI limit for today reached, will retry next run",
-  "HD-Konzert": "skipped: AI limit for today reached, will retry next run",
-  "THE JAZZ CLUB Heidelberg Tickets": "39 events",
+  "Jazz Lounge Mannheim": "13 events",
+  "KIOSK": "nothing found this time",
+  "Tiffany Mannheim": "nothing found this time",
+  "Musikkneipe Eltmann": "nothing found this time",
+  "Jazzkeller": "23 events",
+  "Techno Mannheim": "12 events",
+  "kopf": "10 events",
+  "Nationaltheater Mannheim": "5 events",
+  "HD-Konzert": "nothing found this time",
+  "THE JAZZ CLUB Heidelberg Tickets": "42 events",
   "🎸 Konzerte in Heidelberg": "15 events",
   "Mannheim LGBTQ+ Travel Guide": "7 events",
-  "Karlstorbahnhof lädt zum Picknick mit Livemusik": "8 events"
+  "Karlstorbahnhof lädt zum Picknick mit Livemusik": "10 events"
  },
  "events": [
   {
-   "date": "2026-12-18",
-   "time": "",
-   "title": "Black Eye Country Fest at Cowgirls & Country",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "Folk/Country",
-   "price": "",
-   "url": "https://www.koobit.com/black-eye-country-fest-at-cowgirls-country-e256782",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "",
-   "title": "Essential Flamenco: La Experiencia Flamenca más auténtica de Madrid",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/essential-flamenco-la-experiencia-flamenca-mas-autentica-de-madrid-e156700",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "",
-   "title": "FREE RAVE • Vol. 15",
-   "venue": "MS Connexion Complex Mannheim",
-   "category": "club",
-   "genre": "",
-   "price": "",
-   "url": "https://www.msconnexion.com/programm/club-party.html",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "time": "",
    "title": "Flamenco y cócteles en Tablao Flamenco Las Setas",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/flamenco-y-cocteles-en-tablao-flamenco-las-setas-e164936",
+   "url": "https://www.koobit.com/flamenco-y-cocteles-en-tablao-flamenco-las-setas-e165010",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
-   "time": "",
-   "title": "Glitzmas & Swing: A Michael Bublé Christmas Party",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "club",
-   "genre": "Swing",
-   "price": "",
-   "url": "https://www.koobit.com/glitzmas-swing-a-michael-buble-christmas-party-e5899",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "",
-   "title": "Show en el Tablao Flamenco 1911 + 1 Bebida de Bienvenida",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/show-en-el-tablao-flamenco-1911-1-bebida-de-bienvenida-e164935",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "time": "",
    "title": "Tablao Flamenco Tablao Flamenco 1911- Show Flamenco",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/tablao-flamenco-tablao-flamenco-1911-show-flamenco-e257658",
+   "url": "https://www.koobit.com/tablao-flamenco-tablao-flamenco-1911-show-flamenco-e257696",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
-   "time": "",
-   "title": "Teatro Flamenco: espectáculo Emociones",
+   "date": "2026-12-21",
+   "time": "11:00",
+   "title": "Breakfast with Santa and Mrs Claus",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/teatro-flamenco-espectaculo-emociones-e150664",
+   "url": "https://www.koobit.com/breakfast-with-santa-and-mrs-claus-e263846",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
+   "time": "11:00",
+   "title": "CATSEYE | DEPOT Cardiff",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/catseye-depot-cardiff-e230815",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
    "time": "11:00",
    "title": "Frankenthaler Weihnachtsmarkt 2026: Festlicher Budenzauber auf Rathausplatz und Kornmarkt",
    "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
    "category": "concert",
    "genre": "",
    "price": "0 €",
-   "url": "https://www.mrn-news.de/mrn-event/frankenthaler-weihnachtsmarkt-2026-festlicher-budenzauber-auf-rathausplatz-und-kornmarkt-25/",
+   "url": "https://www.mrn-news.de/mrn-event/frankenthaler-weihnachtsmarkt-2026-festlicher-budenzauber-auf-rathausplatz-und-kornmarkt-27/",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
+   "time": "11:00",
+   "title": "Incarnate Word Cardinals Men's Basketball vs LSU New Orleans Privateers Men's Basketball",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/incarnate-word-vs-lsu-new-orleans-e247778",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "11:00",
+   "title": "Myrtle Beach Bowl",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/myrtle-beach-bowl-e34938",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "11:00",
+   "title": "UMass Minutemen Men's Basketball vs UMass Boston Beacons Men's Basketball",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/umass-vs-umass-boston-e238770",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00",
+   "title": "CopyBet Festive Fixture",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/copybet-festive-fixture-e138131",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00",
+   "title": "GirlyPop Live - Xmas Party| Sunderland Live Arena",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/girlypop-live-xmas-party-sunderland-live-arena-e223391",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00",
+   "title": "GirlyPop Live's Magical Xmas| RM Arena, Sunderland",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/girlypop-lives-magical-xmas-rm-arena-sunderland-e250287",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00",
+   "title": "GirlyPop Live's Short n' Sweetmas | The Clapham Grand, London",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/girlypop-lives-short-n-sweetmas-the-clapham-grand-london-e230816",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00",
+   "title": "Phantom of the Opera Afternoon Tea",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/phantom-of-the-opera-afternoon-tea-e162547",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00",
+   "title": "UNC Greensboro Spartans Men's Basketball vs Carolina University Bruins Men's Basketball",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/unc-greensboro-vs-carolina-university-e247775",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00",
+   "title": "Vivaldi Total Baroque : une création originale Alcôv",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/vivaldi-total-baroque-une-creation-originale-alcov-e260312",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00",
+   "title": "Winthrop Eagles Men's Basketball vs Toccoa Falls Eagles Men's Basketball",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/winthrop-vs-toccoa-falls-e247801",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:10",
+   "title": "The Christmas Jumper Raceday",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/the-christmas-jumper-raceday-e87172",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "13:00",
+   "title": "Boisdale Christmas All Stars Lunch",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/boisdale-christmas-all-stars-lunch-e267215",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "14:00",
+   "title": "Abba 2 nite Christmas special",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/abba-2-nite-christmas-special-e243510",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:00",
+   "title": "Tea with The Grinch",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/tea-with-the-grinch-e263847",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:30",
+   "title": "Festive Floodlit Racing",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/festive-floodlit-racing-e137862",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
    "time": "16:00",
-   "title": "Candlelight : Disney Chansons d'amour",
+   "title": "Maunder's Xmas Acoustic show/Vocal Showcase at Jimmy's",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/candlelight-disney-chansons-damour-e248542",
+   "url": "https://www.koobit.com/maunders-xmas-acoustic-show-vocal-showcase-at-jimmys-e238009",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
-   "time": "16:45",
-   "title": "Candlelight: Christmas Classics",
+   "date": "2026-12-21",
+   "time": "16:30",
+   "title": "Candlelight: Weihnachtsklassiker",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
-   "genre": "",
+   "genre": "Klassik",
    "price": "",
-   "url": "https://www.koobit.com/candlelight-christmas-classics-e185729",
+   "url": "https://www.koobit.com/candlelight-weihnachtsklassiker-e153053",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "time": "17:00",
-   "title": "Candlelight : musiques de Noël",
+   "title": "Carols by Candlelight",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/candlelight-musiques-de-noel-e162512",
+   "url": "https://www.koobit.com/carols-by-candlelight-e236689",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "time": "17:00",
-   "title": "Candlelight: Tribute aan Hans Zimmer",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "Tribute/Cover",
-   "price": "",
-   "url": "https://www.koobit.com/candlelight-tribute-aan-hans-zimmer-e198220",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "17:00",
-   "title": "Mica Paris",
+   "title": "Christmas by candlelight at 235 Shaftesbury Avenue",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/mica-paris-e166466",
+   "url": "https://www.koobit.com/christmas-by-candlelight-at-235-shaftesbury-avenue-e209927",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "time": "17:00",
-   "title": "Vauxhall Comedy",
+   "title": "ESCANDALO!",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/vauxhall-comedy-e237995",
+   "url": "https://www.koobit.com/escandalo-e281093",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
+   "time": "17:00",
+   "title": "Espectáculo flamenco en vivo en Sevilla",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/espectaculo-flamenco-en-vivo-en-sevilla-e177206",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:00",
+   "title": "Inspiración - Show flamenco en Teatro Flamenco Barcelona",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/inspiracion-show-flamenco-en-teatro-flamenco-barcelona-e162548",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:00",
+   "title": "Teatro Flamenco Málaga: Vive la experiencia del Flamenco",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/teatro-flamenco-malaga-vive-la-experiencia-del-flamenco-e254726",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:00",
+   "title": "Teatro Flamenco: espectáculo Emociones",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/teatro-flamenco-espectaculo-emociones-e152226",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
    "time": "17:30",
+   "title": "Candlelight: Vivaldi's Four Seasons",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/candlelight-vivaldis-four-seasons-e224825",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:30",
+   "title": "Candlelight: Vivaldis „Vier Jahreszeiten“",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/candlelight-vivaldis-vier-jahreszeiten-e220128",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:00",
+   "title": "Candlelight : Hommage à Charles Aznavour",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/candlelight-hommage-a-charles-aznavour-e220129",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:00",
+   "title": "Candlelight: Coldplay & Imagine Dragons",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/candlelight-coldplay-imagine-dragons-e240544",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:00",
    "title": "Candlelight: Queen vs. ABBA",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/candlelight-queen-vs-abba-e193834",
+   "url": "https://www.koobit.com/candlelight-queen-vs-abba-e240543",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "time": "18:00",
-   "title": "Candlelight: i classici del Natale a Palazzo Ripetta",
+   "title": "Essential Flamenco: La Experiencia Flamenca más auténtica de Madrid",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/candlelight-i-classici-del-natale-a-palazzo-ripetta-e172919",
+   "url": "https://www.koobit.com/essential-flamenco-la-experiencia-flamenca-mas-autentica-de-madrid-e156708",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "time": "18:00",
-   "title": "Country Night",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "Folk/Country",
-   "price": "",
-   "url": "https://www.koobit.com/country-night-e253590",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "18:00",
-   "title": "Dolly Parton vs Fleetwood Mac | XL Tribute Concert | Liverpool",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "Tribute/Cover",
-   "price": "",
-   "url": "https://www.koobit.com/dolly-parton-vs-fleetwood-mac-xl-tribute-concert-liverpool-e237996",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "18:00",
-   "title": "Espectáculo de flamenco local en Taberna el Cortijo",
+   "title": "Sonarela : Entrez dans les yeux de Mozart",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/espectaculo-de-flamenco-local-en-taberna-el-cortijo-e150665",
+   "url": "https://www.koobit.com/sonarela-entrez-dans-les-yeux-de-mozart-e268129",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
+   "time": "18:00",
+   "title": "Taller de Flamenco con Barra Libre en Malasaña",
+   "venue": "THE JAZZ CLUB Heidelberg Tickets",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.koobit.com/taller-de-flamenco-con-barra-libre-en-malasana-e180934",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-21",
    "time": "18:00",
    "title": "Tardes de Tablao Flamenco",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/tardes-de-tablao-flamenco-e134731",
+   "url": "https://www.koobit.com/tardes-de-tablao-flamenco-e134744",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
-   "time": "18:00",
-   "title": "The Piss: Last Orders - The FINAL Show 18 December",
+   "date": "2026-12-21",
+   "time": "18:30",
+   "title": "Candlelight: Christmas Classics",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/the-piss-last-orders-the-final-show-18-december-e205502",
+   "url": "https://www.koobit.com/candlelight-christmas-classics-e195888",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
-   "time": "18:15",
-   "title": "Flamenco de Leones, Madrid",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/flamenco-de-leones-madrid-e164937",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "time": "18:30",
    "title": "Tablao Opera Flamenca",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/tablao-opera-flamenca-e134733",
+   "url": "https://www.koobit.com/tablao-opera-flamenca-e134746",
    "city": "Heidelberg"
   },
   {
-   "date": "2026-12-18",
-   "time": "19:00",
-   "title": "Candlelight : les classiques de Noël",
+   "date": "2026-12-21",
+   "time": "19:15",
+   "title": "Melbourne Stars Men vs Brisbane Heat Men",
    "venue": "THE JAZZ CLUB Heidelberg Tickets",
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://www.koobit.com/candlelight-les-classiques-de-noel-e195835",
+   "url": "https://www.koobit.com/stars-men-vs-heat-men-e215282",
    "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:00",
-   "title": "Candlelight: El Señor de los Anillos",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/candlelight-el-senor-de-los-anillos-e268111",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:00",
-   "title": "Espectáculo de Flamenco en directo",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/espectaculo-de-flamenco-en-directo-e198215",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:00",
-   "title": "Espectáculo flamenco en La Cueva de Lola",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/espectaculo-flamenco-en-la-cueva-de-lola-e134732",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:00",
-   "title": "The 50 Cent Experience - Amsterdam",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.koobit.com/the-50-cent-experience-amsterdam-e253591",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:00",
-   "title": "The Jazz Room: Un Viaje al Corazón de Nueva Orleans",
-   "venue": "THE JAZZ CLUB Heidelberg Tickets",
-   "category": "concert",
-   "genre": "Jazz",
-   "price": "",
-   "url": "https://www.koobit.com/the-jazz-room-un-viaje-al-corazon-de-nueva-orleans-e198213",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:30",
-   "title": "Ludwigshafen &#8211; Tanz: &#8222;Vollmond&#8220; im Pfalzbau",
-   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.mrn-news.de/mrn-event/ludwigshafen-tanz-vollmond-im-pfalzbau/2026-12-18/",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "20:00",
-   "title": "Ludwigshafen – Prinzregenten Theater – Rent-a-Friend",
-   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
-   "category": "concert",
-   "genre": "",
-   "price": "21 €",
-   "url": "https://www.mrn-news.de/mrn-event/ludwigshafen-prinzregenten-theater-rent-a-friend-2/",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "22:00",
-   "title": "Ludwigshafen &#8211; Konzert: Express Brass Band im Pfalzbau",
-   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
-   "category": "concert",
-   "genre": "Soul / Jazz",
-   "price": "",
-   "url": "https://www.mrn-news.de/mrn-event/ludwigshafen-konzert-express-brass-band-im-pfalzbau/2026-12-18/",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "23:00",
-   "title": "Hoch die Demokratie – DGB Jugendparty",
-   "venue": "Techno Mannheim",
-   "category": "concert",
-   "genre": "Techno / Disco",
-   "price": "",
-   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "23:00",
-   "title": "Hoch die Demokratie – DGB Jugendparty",
-   "venue": "Techno Mannheim",
-   "category": "concert",
-   "genre": "Techno / Disco",
-   "price": "",
-   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "23:00",
-   "title": "OPEN DECKS",
-   "venue": "Techno Mannheim",
-   "category": "concert",
-   "genre": "Techno",
-   "price": "",
-   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "23:00",
-   "title": "OPEN DECKS",
-   "venue": "Techno Mannheim",
-   "category": "concert",
-   "genre": "Techno",
-   "price": "",
-   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "23:00",
-   "title": "THE ASCENSION",
-   "venue": "Soho Mannheim",
-   "category": "concert",
-   "genre": "Hard Techno / Acid",
-   "price": "",
-   "url": "https://soho-club.de/de/?id=136",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "",
-   "title": "Futbol F.C. Barcelona - Real Sociedad. Partit de Lliga",
-   "venue": "kopf",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.planomato.com/es/barcelona/p/fc-barcelona-real-sociedad-camp-nou",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "",
-   "title": "Partido de exhibición de despedida de Roberto Bautista",
-   "venue": "kopf",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.planomato.com/es/castellon-de-la-plana/p/partido-exhibicion-despedida-roberto-bautista",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "10:00",
-   "title": "Landau: Traditioneller Christbaummarkt in der Langstraße startet am 9. Dezember",
-   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
-   "category": "concert",
-   "genre": "",
-   "price": "0 €",
-   "url": "https://www.mrn-news.de/mrn-event/landau-traditioneller-christbaummarkt-in-der-langstrasse-startet-am-9-dezember-10/",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "10:00",
-   "title": "Mannheim: „Advent mal anders“ – kostenloser Theaterworkshop zur Weihnachtszeit in der Abendakademie",
-   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
-   "category": "concert",
-   "genre": "",
-   "price": "0 €",
-   "url": "https://www.mrn-news.de/mrn-event/mannheim-advent-mal-anders-kostenloser-theaterworkshop-zur-weihnachtszeit-in-der-abendakademie-2/",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "15:30",
-   "title": "Frankenthal &#8211; Ballet of Lights 2026: Cinderella verzaubert Frankenthal mit spektakulärer Lichtshow",
-   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
-   "category": "concert",
-   "genre": "",
-   "price": "33 €",
-   "url": "https://www.mrn-news.de/mrn-event/frankenthal-ballet-of-lights-2026-cinderella-verzaubert-frankenthal-mit-spektakulaerer-lichtshow/",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "16:00",
-   "title": "Ludwigshafen – Prinzregenten Theater – Rent-a-Friend",
-   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
-   "category": "concert",
-   "genre": "",
-   "price": "21 €",
-   "url": "https://www.mrn-news.de/mrn-event/ludwigshafen-prinzregenten-theater-rent-a-friend-3/",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "19:00",
-   "title": "Frühschicht",
-   "venue": "Techno Mannheim",
-   "category": "concert",
-   "genre": "Tech House",
-   "price": "",
-   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "19:00",
-   "title": "Frühschicht",
-   "venue": "Techno Mannheim",
-   "category": "concert",
-   "genre": "Tech House",
-   "price": "",
-   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "20:00",
-   "title": "Hard Rock Club – Party",
-   "venue": "7er Club Mannheim",
-   "category": "club",
-   "genre": "Hard Rock",
-   "price": "",
-   "url": "https://7er-club.de/show/hard-rock-club-2026-12-19/",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "20:00",
-   "title": "Thomas Siffling&#8217;s Christmas Gala",
-   "venue": "Rosengarten",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.rosengarten-mannheim.de/veranstaltung/thomas-sifflings-christmas-gala/",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "21:00",
-   "title": "Sidesteps",
-   "venue": "🎸 Konzerte in Heidelberg",
-   "category": "concert",
-   "genre": "Bass / Funk",
-   "price": "",
-   "url": "https://www.eventfinder.de/veranstaltung/3321440/sidesteps-in-heidelberg-am-2026-12-19-um-21-00-uhr/",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "23:00",
-   "title": "Enjoy the Darkness",
-   "venue": "Soho Mannheim",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://soho-club.de/de/?id=137",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "23:00",
-   "title": "Marsolo, Fabe presented by Supersonic",
-   "venue": "Techno Mannheim",
-   "category": "concert",
-   "genre": "House",
-   "price": "",
-   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "23:00",
-   "title": "Marsolo, Fabe presented by Supersonic",
-   "venue": "Techno Mannheim",
-   "category": "concert",
-   "genre": "House",
-   "price": "",
-   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "23:00",
-   "title": "Ponyclub - For Gays, Queers & Friends",
-   "venue": "Techno Mannheim",
-   "category": "concert",
-   "genre": "Techno / Disco",
-   "price": "",
-   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "23:00",
-   "title": "Ponyclub - For Gays, Queers & Friends",
-   "venue": "Techno Mannheim",
-   "category": "concert",
-   "genre": "Techno / Disco",
-   "price": "",
-   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "",
-   "title": "SUPER SCHWARZER NACHMITTAG • inkl. DÜSCHDA Markt",
-   "venue": "MS Connexion Complex Mannheim",
-   "category": "club",
-   "genre": "",
-   "price": "",
-   "url": "https://www.msconnexion.com/programm/club-party.html",
-   "city": "Mannheim"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "11:00",
-   "title": "Pünktchen und Anton",
-   "venue": "🎸 Konzerte in Heidelberg",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.eventfinder.de/veranstaltung/3306594/puenktchen-und-anton-in-heidelberg-am-2026-12-20-um-11-00-uhr/",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "16:00",
-   "title": "Universitätskonzert: „Great is the Lord“",
-   "venue": "HD-Konzert",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.uni-heidelberg.de/en",
-   "city": "Heidelberg"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "20:00",
-   "title": "Blechschaden – Weihnachtskonzert",
-   "venue": "Rosengarten",
-   "category": "concert",
-   "genre": "",
-   "price": "",
-   "url": "https://www.rosengarten-mannheim.de/veranstaltung/blechschaden/",
-   "city": "Mannheim"
   },
   {
    "date": "2026-12-21",
@@ -688,6 +512,17 @@
    "city": "Mannheim"
   },
   {
+   "date": "2026-12-21",
+   "time": "20:00",
+   "title": "Mannheim Jazz Orchestra - Konzert #3",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "frei",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
    "date": "2026-12-22",
    "time": "",
    "title": "Convite de la Noche de Rábanos 2026",
@@ -697,6 +532,50 @@
    "price": "",
    "url": "https://www.planomato.com/es/oaxaca/p/convite-noche-rabanos",
    "city": "Mannheim"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "07:00",
+   "title": "Frankenthal-Frankenthaler Wochenmarkt",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "0 €",
+   "url": "https://www.mrn-news.de/mrn-event/frankenthal-frankenthaler-wochenmarkt-24/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:00",
+   "title": "Landau: Traditioneller Christbaummarkt in der Langstraße startet am 9. Dezember",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "0 €",
+   "url": "https://www.mrn-news.de/mrn-event/landau-traditioneller-christbaummarkt-in-der-langstrasse-startet-am-9-dezember-12/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "11:00",
+   "title": "Frankenthaler Weihnachtsmarkt 2026: Festlicher Budenzauber auf Rathausplatz und Kornmarkt",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "0 €",
+   "url": "https://www.mrn-news.de/mrn-event/frankenthaler-weihnachtsmarkt-2026-festlicher-budenzauber-auf-rathausplatz-und-kornmarkt-28/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:30",
+   "title": "Ludwigshafen &#8211; Morgen, Kinder, wird’s was geben &#8230; Weihnachtsgeschichten im Pfalzbau",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.mrn-news.de/mrn-event/ludwigshafen-morgen-kinder-wirds-was-geben-weihnachtsgeschichten-im-pfalzbau/2026-12-22/1/",
+   "city": "Heidelberg"
   },
   {
    "date": "2026-12-22",
@@ -722,6 +601,28 @@
   },
   {
    "date": "2026-12-23",
+   "time": "10:00",
+   "title": "Landau: Traditioneller Christbaummarkt in der Langstraße startet am 9. Dezember",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "0 €",
+   "url": "https://www.mrn-news.de/mrn-event/landau-traditioneller-christbaummarkt-in-der-langstrasse-startet-am-9-dezember-13/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:00",
+   "title": "Frankenthaler Weihnachtsmarkt 2026: Festlicher Budenzauber auf Rathausplatz und Kornmarkt",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "0 €",
+   "url": "https://www.mrn-news.de/mrn-event/frankenthaler-weihnachtsmarkt-2026-festlicher-budenzauber-auf-rathausplatz-und-kornmarkt-29/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-23",
    "time": "19:00",
    "title": "Tatsächlich… Liebe in Concert &#8211; Der Weihnachtsklassiker mit Live-Orchester",
    "venue": "Rosengarten",
@@ -743,6 +644,28 @@
    "city": "Heidelberg"
   },
   {
+   "date": "2026-12-23",
+   "time": "20:00",
+   "title": "Jimi Hering Weihnachts Experience",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "frei",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "22:00",
+   "title": "XMAS NIGHT",
+   "venue": "Soho Mannheim",
+   "category": "concert",
+   "genre": "House / Hip-Hop",
+   "price": "",
+   "url": "https://soho-club.de/de/?id=149",
+   "city": "Mannheim"
+  },
+  {
    "date": "2026-12-24",
    "time": "",
    "title": "ALL NIGHT LONG • X-Mas Special",
@@ -755,7 +678,7 @@
   },
   {
    "date": "2026-12-24",
-   "time": "23:00",
+   "time": "00:00",
    "title": "FROHE WEIHNACHTEN!",
    "venue": "Soho Mannheim",
    "category": "concert",
@@ -763,6 +686,17 @@
    "price": "",
    "url": "https://soho-club.de/de/?id=150",
    "city": "Mannheim"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:00",
+   "title": "Speyer &#8211; Gottesdienste der Weihnachtszeit",
+   "venue": "Karlstorbahnhof lädt zum Picknick mit Livemusik",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.mrn-news.de/mrn-event/speyer-gottesdienste-der-weihnachtszeit/",
+   "city": "Heidelberg"
   },
   {
    "date": "2026-12-24",
@@ -887,6 +821,28 @@
   },
   {
    "date": "2026-12-26",
+   "time": "19:00",
+   "title": "Die Zauberflöte – Oper",
+   "venue": "Nationaltheater Mannheim",
+   "category": "concert",
+   "genre": "Klassik",
+   "price": "",
+   "url": "https://www.nationaltheater-mannheim.de/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "21:30",
+   "title": "New York Jazz Bar LIVE Saturday Edition",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller/2530366?date=2026-12-26",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2026-12-26",
    "time": "23:00",
    "title": "David Löhlein",
    "venue": "Techno Mannheim",
@@ -931,6 +887,17 @@
   },
   {
    "date": "2026-12-27",
+   "time": "",
+   "title": "Bàsquet F.C. Barcelona - Real Madrid, Partit de la Lliga Endesa 2026-2027",
+   "venue": "kopf",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.planomato.com/es/barcelona/p/basquet-fc-barcelona-real-madrid-liga-endesa-2026-2027",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2026-12-27",
    "time": "11:00",
    "title": "Pünktchen und Anton",
    "venue": "🎸 Konzerte in Heidelberg",
@@ -939,6 +906,17 @@
    "price": "",
    "url": "https://www.eventfinder.de/veranstaltung/3306593/puenktchen-und-anton-in-heidelberg-am-2026-12-27-um-11-00-uhr/",
    "city": "Heidelberg"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "16:00",
+   "title": "Alice im Wunderland – Familienoper",
+   "venue": "Nationaltheater Mannheim",
+   "category": "concert",
+   "genre": "Klassik",
+   "price": "",
+   "url": "https://www.nationaltheater-mannheim.de/",
+   "city": "Mannheim"
   },
   {
    "date": "2026-12-27",
@@ -1025,7 +1003,7 @@
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://altefeuerwache.com/programm/termin/2026/dezember/30/erika-stucky-11/",
+   "url": "http://www.altefeuerwache.com.",
    "city": "Mannheim"
   },
   {
@@ -1084,6 +1062,28 @@
    "city": "Heidelberg"
   },
   {
+   "date": "2026-12-30",
+   "time": "20:00",
+   "title": "Erika Stucky",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "21:00",
+   "title": "The Famous Jazz Jam Session · Final Jam of 2026",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller/2530371?date=2026-12-30",
+   "city": "Mannheim"
+  },
+  {
    "date": "2026-12-31",
    "time": "",
    "title": "Apertura de la Puerta Santa de Santiago",
@@ -1139,6 +1139,17 @@
    "city": "Heidelberg"
   },
   {
+   "date": "2026-12-31",
+   "time": "19:00",
+   "title": "Die Zauberflöte – Oper (letztes Mal)",
+   "venue": "Nationaltheater Mannheim",
+   "category": "concert",
+   "genre": "Klassik",
+   "price": "",
+   "url": "https://www.nationaltheater-mannheim.de/",
+   "city": "Mannheim"
+  },
+  {
    "date": "2027-01-01",
    "time": "00:00",
    "title": "HAPPY NEW YEAR",
@@ -1172,6 +1183,28 @@
    "city": "Heidelberg"
   },
   {
+   "date": "2027-01-01",
+   "time": "18:00",
+   "title": "Neujahrskonzert",
+   "venue": "🎸 Konzerte in Heidelberg",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.eventfinder.de/veranstaltung/3307281/neujahrskonzert-in-heidelberg-am-2027-01-01-um-18-00-uhr/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "19:00",
+   "title": "Nabucco – Oper",
+   "venue": "Nationaltheater Mannheim",
+   "category": "concert",
+   "genre": "Klassik",
+   "price": "",
+   "url": "https://www.nationaltheater-mannheim.de/",
+   "city": "Mannheim"
+  },
+  {
    "date": "2027-01-02",
    "time": "",
    "title": "SUPER SCHWARZES MANNHEIM",
@@ -1184,6 +1217,17 @@
   },
   {
    "date": "2027-01-02",
+   "time": "16:00",
+   "title": "Alice im Wunderland – Familienoper (Theatertag)",
+   "venue": "Nationaltheater Mannheim",
+   "category": "concert",
+   "genre": "Klassik",
+   "price": "",
+   "url": "https://www.nationaltheater-mannheim.de/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-02",
    "time": "19:00",
    "title": "Purple Rising – The Deep Purple Experience",
    "venue": "7er Club Mannheim",
@@ -1191,6 +1235,17 @@
    "genre": "",
    "price": "",
    "url": "https://7er-club.de/show/purple-rising-2026/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "",
+   "title": "Celta de Vigo - Deportivo da Coruña",
+   "venue": "kopf",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.planomato.com/es/vigo/p/celta-deportivo-vigo",
    "city": "Mannheim"
   },
   {
@@ -1217,6 +1272,17 @@
   },
   {
    "date": "2027-01-05",
+   "time": "",
+   "title": "Recepción de los Reyes Magos en la Tirolina Las Hoces",
+   "venue": "kopf",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.planomato.com/es/cuenca/p/recepcion-reyes-magos-tirolina-cuenca",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-05",
    "time": "19:00",
    "title": "Lemmy Farewell Party No. 10 – mit Hammersmith – Motörhead Tribute",
    "venue": "7er Club Mannheim",
@@ -1238,6 +1304,17 @@
    "city": "Mannheim"
   },
   {
+   "date": "2027-01-06",
+   "time": "20:00",
+   "title": "Erster Mittwoch im Monat",
+   "venue": "🎸 Konzerte in Heidelberg",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.eventfinder.de/veranstaltung/3486214/erster-mittwoch-im-monat-in-heidelberg-am-2027-01-06-um-20-00-uhr/",
+   "city": "Heidelberg"
+  },
+  {
    "date": "2027-01-07",
    "time": "20:00",
    "title": "Schwanensee",
@@ -1246,6 +1323,61 @@
    "genre": "",
    "price": "",
    "url": "https://www.rosengarten-mannheim.de/veranstaltung/schwanensee/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "21:00",
+   "title": "New York Jazz Bar LIVE",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller/2570890?date=2027-01-07",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "20:00",
+   "title": "Das Phantom der Oper &#8211; Die Originalproduktion von Sasson/Sautter",
+   "venue": "Rosengarten",
+   "category": "concert",
+   "genre": "Klassik",
+   "price": "",
+   "url": "https://www.rosengarten-mannheim.de/veranstaltung/das-phantom-der-oper-die-originalproduktion-von-sasson-sautter/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "20:00",
+   "title": "OPERN AUF BAYRISCH / Gerd Anthoff / Monika Gruber / Michael Lerchenberg",
+   "venue": "Rosengarten",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.rosengarten-mannheim.de/veranstaltung/opern-auf-bayrisch/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "21:00",
+   "title": "Blowing off the roof",
+   "venue": "🎸 Konzerte in Heidelberg",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.eventfinder.de/veranstaltung/3392255/blowing-off-the-roof-in-heidelberg-am-2027-01-08-um-21-00-uhr/",
+   "city": "Heidelberg"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "21:30",
+   "title": "New York Jazz Bar LIVE Friday Edition — Moritz Koser & Friends",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
    "city": "Mannheim"
   },
   {
@@ -1283,6 +1415,17 @@
   },
   {
    "date": "2027-01-09",
+   "time": "21:30",
+   "title": "Sam Hogarth Trio feat. Grace Sheene – Saturday",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-09",
    "time": "23:00",
    "title": "AZZEL 447",
    "venue": "Techno Mannheim",
@@ -1324,6 +1467,17 @@
    "price": "",
    "url": "https://techno-essentials.de/pages/techno-events-mannheim",
    "city": "Heidelberg"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "20:00",
+   "title": "Swingsize Orchestra – Swingin' Sunday",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Swing",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
   },
   {
    "date": "2027-01-13",
@@ -1334,6 +1488,50 @@
    "genre": "",
    "price": "",
    "url": "https://www.planomato.com/es/valladolid/p/pinguinos-valladolid-2027",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "20:00",
+   "title": "Producer's Club",
+   "venue": "Popakademie Baden-Württemberg",
+   "category": "club",
+   "genre": "",
+   "price": "frei",
+   "url": "https://www.popakademie.de/de/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "21:00",
+   "title": "The Famous Jazz Jam Session · 25 Years",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "21:00",
+   "title": "New York Jazz Bar LIVE",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "21:30",
+   "title": "Ben Kraef Quartet – Friday",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
    "city": "Mannheim"
   },
   {
@@ -1367,6 +1565,17 @@
    "genre": "Tribute/Cover",
    "price": "",
    "url": "https://7er-club.de/show/parris-2027-01-16/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "21:30",
+   "title": "Jesse Davis Quartet Worldstars Saturday",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
    "city": "Mannheim"
   },
   {
@@ -1414,6 +1623,28 @@
    "city": "Heidelberg"
   },
   {
+   "date": "2027-01-17",
+   "time": "20:00",
+   "title": "Jesse Davis Quartet Worldstars Sunday",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "21:00",
+   "title": "The Famous Jazz Jam Session · 25 Years",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
    "date": "2027-01-21",
    "time": "",
    "title": "Plexus polaire (NO/FR): Trust me for a while",
@@ -1421,7 +1652,40 @@
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://altefeuerwache.com/programm/termin/2027/januar/21/plexus-polaire-no-fr-trust-me-for-a-while/",
+   "url": "http://www.altefeuerwache.com.",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "20:00",
+   "title": "Plexus polaire (NO/FR): Trust me for a while",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "21:00",
+   "title": "New York Jazz Bar LIVE",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "21:30",
+   "title": "Joan Fort Quartet – Friday",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
    "city": "Mannheim"
   },
   {
@@ -1458,6 +1722,61 @@
    "city": "Mannheim"
   },
   {
+   "date": "2027-01-23",
+   "time": "20:00",
+   "title": "Ariel Doron (IL/DE): Mitzi‘s Mensch",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "20:00",
+   "title": "Konzert & Theater – Vivaldi – Die vier Jahreszeiten",
+   "venue": "Schloss Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.schloss-mannheim.de/besuchsinformation/fuehrungen-veranstaltungen",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "21:30",
+   "title": "Joan Fort Quartet – Saturday",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "23:00",
+   "title": "Mika Heggemann",
+   "venue": "Techno Mannheim",
+   "category": "concert",
+   "genre": "Trance",
+   "price": "",
+   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "23:00",
+   "title": "Mika Heggemann",
+   "venue": "Techno Mannheim",
+   "category": "concert",
+   "genre": "Trance",
+   "price": "",
+   "url": "https://techno-essentials.de/pages/techno-events-mannheim",
+   "city": "Heidelberg"
+  },
+  {
    "date": "2027-01-24",
    "time": "17:00",
    "title": "Neujahrskonzert der Stadt Bruchsal",
@@ -1469,6 +1788,17 @@
    "city": "Mannheim"
   },
   {
+   "date": "2027-01-25",
+   "time": "20:00",
+   "title": "Maxim Storms (BE): Nuggets",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
    "date": "2027-01-27",
    "time": "",
    "title": "Raum 305 (DE): Hier sowie dort",
@@ -1476,7 +1806,84 @@
    "category": "concert",
    "genre": "",
    "price": "",
-   "url": "https://altefeuerwache.com/programm/termin/2027/januar/27/raum-305-de-hier-sowie-dort/",
+   "url": "http://www.altefeuerwache.com.",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "20:00",
+   "title": "Raum 305 (DE): Hier sowie dort",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "20:00",
+   "title": "Work in Progress Club",
+   "venue": "Popakademie Baden-Württemberg",
+   "category": "club",
+   "genre": "",
+   "price": "frei",
+   "url": "https://www.popakademie.de/de/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "21:00",
+   "title": "The Famous Jazz Jam Session · 25 Years",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "20:00",
+   "title": "Das Helmi (DE): Champagner auf Rolex",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "21:00",
+   "title": "New York Jazz Bar LIVE",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "20:00",
+   "title": "Company La Pendue (FR): La Manékine",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "21:30",
+   "title": "Jo Aldinger’s Downbeatclub – Friday",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
    "city": "Mannheim"
   },
   {
@@ -1491,6 +1898,17 @@
    "city": "Mannheim"
   },
   {
+   "date": "2027-01-30",
+   "time": "21:30",
+   "title": "Steffen Weber’s Groove Experience – Saturday",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
    "date": "2027-02-04",
    "time": "",
    "title": "Sitges Carnival",
@@ -1500,6 +1918,17 @@
    "price": "",
    "url": "https://gayborhood.com/events/sitges-carnival/",
    "city": "Heidelberg"
+  },
+  {
+   "date": "2027-02-04",
+   "time": "21:00",
+   "title": "New York Jazz Bar LIVE",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
   },
   {
    "date": "2027-02-05",
@@ -1524,6 +1953,17 @@
    "city": "Heidelberg"
   },
   {
+   "date": "2027-02-05",
+   "time": "20:00",
+   "title": "Kool Savas – „Rap Genius 4: Final Edition“",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "Hip-Hop",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
    "date": "2027-02-06",
    "time": "",
    "title": "SUPER SCHWARZES MANNHEIM",
@@ -1543,6 +1983,39 @@
    "genre": "",
    "price": "",
    "url": "https://7er-club.de/show/zurueck-in-die-80er-2027-02-06/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-02-06",
+   "time": "20:00",
+   "title": "Martin Kohlstedt Live in der Christuskirche",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-02-06",
+   "time": "20:00",
+   "title": "Monet192 – Can You See Me",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-02-11",
+   "time": "21:00",
+   "title": "New York Jazz Bar LIVE",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
    "city": "Mannheim"
   },
   {
@@ -1590,6 +2063,28 @@
    "city": "Mannheim"
   },
   {
+   "date": "2027-02-14",
+   "time": "20:00",
+   "title": "The Rasmus – Opener: WOLFRAM, Support: ATLAS",
+   "venue": "Jazz Lounge Mannheim",
+   "category": "concert",
+   "genre": "",
+   "price": "",
+   "url": "https://altefeuerwache.com/programm/gesamtprogramm/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-02-18",
+   "time": "21:00",
+   "title": "New York Jazz Bar LIVE",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
+   "city": "Mannheim"
+  },
+  {
    "date": "2027-02-19",
    "time": "19:00",
    "title": "Mode Machine – Depeche Mode Tribute",
@@ -1609,6 +2104,17 @@
    "genre": "",
    "price": "",
    "url": "https://www.stamitzorchester-mannheim.de/konzerte/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-02-25",
+   "time": "21:00",
+   "title": "New York Jazz Bar LIVE",
+   "venue": "Jazzkeller",
+   "category": "concert",
+   "genre": "Jazz",
+   "price": "",
+   "url": "https://www.tickettailor.com/events/jazzkeller",
    "city": "Mannheim"
   },
   {
@@ -1686,6 +2192,39 @@
    "genre": "Tribute/Cover",
    "price": "",
    "url": "https://7er-club.de/show/suzzieq-2027-03-13/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-03-19",
+   "time": "19:00",
+   "title": "Agnethas Affair – ABBA Tribute Show",
+   "venue": "7er Club Mannheim",
+   "category": "concert",
+   "genre": "Tribute/Cover",
+   "price": "",
+   "url": "https://7er-club.de/show/agnethas-affair-2027-03-19/",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-03-20",
+   "time": "",
+   "title": "DEXIT TECHNO • The Throne",
+   "venue": "MS Connexion Complex Mannheim",
+   "category": "club",
+   "genre": "Techno",
+   "price": "",
+   "url": "https://www.msconnexion.com/programm/club-party.html",
+   "city": "Mannheim"
+  },
+  {
+   "date": "2027-03-20",
+   "time": "19:00",
+   "title": "Randstein – Rammstein Tribute",
+   "venue": "7er Club Mannheim",
+   "category": "concert",
+   "genre": "Tribute/Cover",
+   "price": "",
+   "url": "https://7er-club.de/show/randstein-2027-03-20/",
    "city": "Mannheim"
   }
  ]
